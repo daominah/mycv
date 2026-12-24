@@ -15,24 +15,26 @@ Contact:
 
 ## Summary
 
-Backend engineer with 10 years of experience, primarily in Go.
+**Backend engineer with over 10 years of experience, primarily in Go.**
 
-Work best on small teams where ownership means driving a task to done,
+Work best on small teams where **ownership** means driving a task to done,
 not necessarily implementing every piece:
 bring in teammates to move parts forward,
 follow up gently to keep the work on track.
 
-Also, comfortable owning a service end to end solo:
-clarifying requirements, design, test-driven implementation,
-documentation, observability, deployment, production debugging.
-Favor demoing a minimal working result to stakeholders early,
-because real feedback beats long planning.
+Also, comfortable **owning a service end to end solo**:
+start from the real need behind a request, not just the ticket,
+and capture it in business-level tests before writing the code.
+**Work is done when customers or stakeholders can use what they need**,
+not when the code is merged.
+Prefer to show stakeholders a small working version early,
+because real feedback is more useful than long planning.
 
 Understand how concurrent reads and writes affect data integrity;
-have found and fixed race conditions in production systems.
+have **found and fixed race conditions in production systems**.
 
 Embrace AI tools: maintain context through docs and skills,
-build reusable workflows to reduce manual corrections and repetitive work.
+**build reusable AI workflows** to reduce manual corrections and repetitive work.
 
 ## Experience
 
@@ -42,13 +44,18 @@ Wallet Studio: a platform that manages digital passes
 in Google Wallet and Apple Wallet for enterprise customers.
 Remote from Vietnam, head office in Berlin, Germany.
 
-- Owned the Google Wallet integration and sync service.
+- Owned the Google Wallet integration and improved Apple Wallet updates,
+  so passes on customers' phones stay current with less unnecessary traffic.
+- Led Apple certificate self-service: customers set up their own certificates
+  with a clear guide, and their feedback shapes improvements,
+  saving effort for our developers and customer success managers.
+- Built single sign-on for enterprise customers,
+  from implementation to helping their administrators set it up.
 - Built new services: email dispatching, content compliance.
-- Tuned PostgreSQL queries and indexes on tables with millions of rows,
-  significantly improved batch operation speed.
-- Instrumented services with OpenTelemetry metrics.
-- Initiated flow diagrams, API specs, and operational runbooks.
-- Tech: Go, Python, PostgreSQL, Claude Code.
+- Sped up batch operations on millions of records by tuning PostgreSQL.
+- Improved production monitoring,
+  so the team can catch errors before customers report them.
+- Tech: Go, Python, JavaScript, PostgreSQL, OpenTelemetry, Claude Code.
 
 ### Difisoft VN, Software Engineer, 2019 - 2023
 
